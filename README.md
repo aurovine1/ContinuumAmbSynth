@@ -54,6 +54,12 @@ Continuum ships with 5 built-in ambient presets accessible from the top header d
 * **Format:** VST3
 * **Runtime:** Statically linked (no additional Visual C++ redistributables required)
 
+### Music & Support
+Continuum v1.0 is completely free. You can hear the full demo track *Space Drift*—created entirely with Continuum—on Bandcamp:
+
+* **Space Drift (Bandcamp):** https://rodentsconquernewyork.bandcamp.com/track/space-drift-continuum-ambient-synth-demo
+* **Web:** https://plus-one.uk
+
 ---
 
 ## License
